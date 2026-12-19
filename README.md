@@ -7,6 +7,8 @@ Financial fraud rarely follows a single pattern. Fraudsters exploit transaction 
 
 This project demonstrates how 12 distinct fraud patterns can be identified using **SQL alone**—without machine learning—as a fast, explainable, and auditable first line of defense.
 
+[💾 Download the Dataset Here](https://drive.google.com/file/d/1zfeWtg6VlltTSo_-fGUxbskcdve9l9FO/view?usp=sharing)
+
 ---
 
 ## 📊 Dataset Summary
